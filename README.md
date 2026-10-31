@@ -71,6 +71,8 @@ ATTN_IMPLEMENTATION=flash_attention_2 cog predict -i prompt="..." -i image=@/pat
 - GPU strongly recommended for good performance. CPU runs use float32 and are slow.
 - For large/long videos, increase `video_max_frames` selectively to balance quality and speed.
 
-### License and attribution
-- Code in this repository is Apache-2.0.
-- Use of MiniCPM-V series weights must follow the MiniCPM Model License provided by OpenBMB. See the model card: [MiniCPM-V-4 on Hugging Face](https://huggingface.co/openbmb/MiniCPM-V-4).
+### License
+
+The code in this repository is licensed under the [Apache License 2.0](LICENSE).
+
+The model weights are not covered by this license. [openbmb/MiniCPM-V-4](https://huggingface.co/openbmb/MiniCPM-V-4) is released under the [Apache 2.0](https://github.com/OpenBMB/MiniCPM-V/blob/main/LICENSE) license.
